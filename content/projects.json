@@ -106,5 +106,31 @@
     "art_footer": "STRESS / DEFORMATION",
     "card_size": "large",
     "card_theme": "sand"
+  },
+  {
+    "id": "Medical Stretcher",
+    "title": "Medical Stretcher — CAD Model",
+    "card_title": "Medical Stretcher",
+    "card_subtitle": "— CAD Model",
+    "short": "Medical Stretcher",
+    "card_type": "CAD / MECHANICAL DESIGN",
+    "category": "design",
+    "category_label": "MECHANICAL DESIGN",
+    "discipline": "CAD / Mechanical Design",
+    "summary": "• Worked on mechanical modelling and assembly design of a medical stretcher, addressing assembly challenges and carrying out engineering\ndesign calculations.\n• Led a team that qualified for the second stage of the competition.",
+    "card_description": "Investigating engine geometry and component arrangement through three-dimensional modelling.",
+    "overview": "This project focuses on representing engine components in three dimensions and understanding how their geometry contributes to an overall assembly.",
+    "approach": "Part-level geometric modelling and assembly-based CAD work, supported by the source models and visual documentation available in the repository.",
+    "takeaway": "Use the gallery and source files to inspect the component arrangement, model views and available CAD data. The portfolio presents the model as a design exercise, not an experimentally validated engine.",
+    "tools": [
+      "3D CAD",
+      "Component Modelling",
+      "Assembly"
+    ],
+    "thumbnail": "/My_profile/assets/uploads/images/screenshot-2026-12-17-231025.png",
+    "model_3d": "/My_profile/assets/uploads/models/strecther-animation.glb",
+    "art_footer": "PARTS / ASSEMBLIES",
+    "card_size": "small",
+    "card_theme": "peach"
   }
 ]
