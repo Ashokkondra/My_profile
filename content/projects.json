@@ -27,33 +27,6 @@
     "card_theme": "blue"
   },
   {
-    "id": "v6-turbo-engine",
-    "title": "V6 Turbocharged Engine — CAD Model",
-    "card_title": "V6 Turbocharged Engine",
-    "card_subtitle": "— CAD Model",
-    "short": "V6 Turbocharged Engine",
-    "card_type": "CAD / MECHANICAL DESIGN",
-    "category": "design",
-    "category_label": "MECHANICAL DESIGN",
-    "discipline": "CAD / Mechanical Design",
-    "summary": "A 3D modelling project examining the geometry and layout of a V6 turbocharged engine.",
-    "card_description": "Investigating engine geometry and component arrangement through three-dimensional modelling.",
-    "overview": "This project focuses on representing engine components in three dimensions and understanding how their geometry contributes to an overall engine assembly.",
-    "approach": "Part-level geometric modelling and assembly-based CAD work, supported by the source models and visual documentation available in the repository.",
-    "takeaway": "Use the gallery and source files to inspect the component arrangement, model views and available CAD data. The portfolio presents the model as a design exercise, not an experimentally validated engine.",
-    "tools": [
-      "3D CAD",
-      "Component Modelling",
-      "Assembly"
-    ],
-    "thumbnail": "/My_profile/assets/uploads/images/v6-turbo-engine-cover.webp",
-    "model_3d": "/My_profile/assets/uploads/models/v6turboengineasm-compressed-2.glb",
-    "repo_url": "https://github.com/Ashokkondra/V6-Turbo-Engine",
-    "art_footer": "PARTS / ASSEMBLIES",
-    "card_size": "small",
-    "card_theme": "peach"
-  },
-  {
     "id": "jet-engine",
     "title": "Jet Engine — 3D Modelling",
     "card_title": "Jet Engine",
@@ -106,6 +79,33 @@
     "art_footer": "STRESS / DEFORMATION",
     "card_size": "large",
     "card_theme": "sand"
+  },
+  {
+    "id": "v6-turbo-engine",
+    "title": "V6 Turbocharged Engine — CAD Model",
+    "card_title": "V6 Turbocharged Engine",
+    "card_subtitle": "— CAD Model",
+    "short": "V6 Turbocharged Engine",
+    "card_type": "CAD / MECHANICAL DESIGN",
+    "category": "design",
+    "category_label": "MECHANICAL DESIGN",
+    "discipline": "CAD / Mechanical Design",
+    "summary": "A 3D modelling project examining the geometry and layout of a V6 turbocharged engine.",
+    "card_description": "Investigating engine geometry and component arrangement through three-dimensional modelling.",
+    "overview": "This project focuses on representing engine components in three dimensions and understanding how their geometry contributes to an overall engine assembly.",
+    "approach": "Part-level geometric modelling and assembly-based CAD work, supported by the source models and visual documentation available in the repository.",
+    "takeaway": "Use the gallery and source files to inspect the component arrangement, model views and available CAD data. The portfolio presents the model as a design exercise, not an experimentally validated engine.",
+    "tools": [
+      "3D CAD",
+      "Component Modelling",
+      "Assembly"
+    ],
+    "thumbnail": "/My_profile/assets/uploads/images/v6-turbo-engine-cover.webp",
+    "model_3d": "/My_profile/assets/uploads/models/v6turboengineasm-compressed-2.glb",
+    "repo_url": "https://github.com/Ashokkondra/V6-Turbo-Engine",
+    "art_footer": "PARTS / ASSEMBLIES",
+    "card_size": "small",
+    "card_theme": "peach"
   },
   {
     "id": "Medical Stretcher.",
